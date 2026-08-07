@@ -1,0 +1,1 @@
+När du implementerar en ny funktion i src/, uppdatera alltid filen docs/Skeleton.md med en kort förklaring av hur den nya komponenten fungerar. Innan du börjar skriva ny kod, läs alltid docs/Idéer.md för att förstå mina övergripande mål.
