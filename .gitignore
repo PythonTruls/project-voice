@@ -1,4 +1,20 @@
+# Virtual Enviroment
 env/
+
+# Python-cache
 __pycache__/
+
+# Obsidian local settings
 .obsidian/
+
+# incase backups are created by vim
 *~
+*.swp
+*.swo
+*.un~
+.*.un~
+
+# Sensitive info
+src/.env
+*.env
+.env/
