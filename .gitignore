@@ -18,3 +18,4 @@ __pycache__/
 src/.env
 *.env
 .env/
+.DS_Store
