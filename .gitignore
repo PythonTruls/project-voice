@@ -19,3 +19,4 @@ src/.env
 *.env
 .env/
 .DS_Store
+.env
